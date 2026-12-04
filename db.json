@@ -1,0 +1,187 @@
+{
+  "notices": [
+    {
+      "id": "1",
+      "title": "Web Development Workshop Registration Open",
+      "description": "Registration is open for a sample two-day beginner workshop on HTML and CSS. Seats are limited, so register early.",
+      "category": "Workshop",
+      "date": "2026-11-28",
+      "status": "Open",
+      "details": [
+        "This is a sample notice. Registration is open for a two-day beginner workshop on HTML and CSS.",
+        "Participants will build and style a simple web page from scratch with guidance from mentors.",
+        "Seats are limited, so interested learners should contact the team early to reserve a place."
+      ],
+      "image": "/images/covers/workshop.svg"
+    },
+    {
+      "id": "2",
+      "title": "Volunteer Recruitment for Annual Tech Fair",
+      "description": "YSSE is looking for volunteers to help run a sample Annual Tech Fair. Teams are needed for registration, logistics and guest management.",
+      "category": "Recruitment",
+      "date": "2026-11-25",
+      "status": "Open",
+      "details": [
+        "This is a sample notice. Volunteers are being recruited to help run the Annual Tech Fair.",
+        "Teams are needed for registration, logistics and guest management.",
+        "Volunteers receive a briefing, a certificate and a chance to meet industry guests (sample benefits)."
+      ],
+      "image": "/images/covers/recruitment.svg"
+    },
+    {
+      "id": "3",
+      "title": "Python Training Program: Batch 3 Schedule",
+      "description": "The class schedule and venue for sample Batch 3 are finalised. Classes run twice a week for six weeks, with a short project at the end.",
+      "category": "Training",
+      "date": "2026-11-20",
+      "status": "Published",
+      "details": [
+        "This is a sample notice. The class schedule and venue for Batch 3 of the Python Training Program are finalised.",
+        "Classes run twice a week for six weeks, with a short project at the end.",
+        "Attendance is required to receive the certificate."
+      ],
+      "image": "/images/covers/training.svg"
+    },
+    {
+      "id": "4",
+      "title": "Internship Application Deadline",
+      "description": "Sample notice: applications for the upcoming internship program close soon. Students should submit their forms before the deadline.",
+      "category": "Recruitment",
+      "date": "2026-11-18",
+      "status": "Closing Soon",
+      "details": [
+        "This is a sample notice. Applications for the upcoming short internship program will close soon.",
+        "Applicants should be comfortable working in a team and learning new tools.",
+        "Use the contact page to ask about the application process."
+      ],
+      "image": "/images/covers/recruitment.svg"
+    },
+    {
+      "id": "5",
+      "title": "Open Day: Meet the Mentors",
+      "description": "A sample open day where learners can meet mentors, ask questions and see how short courses work.",
+      "category": "Event",
+      "date": "2026-11-12",
+      "status": "Published",
+      "details": [
+        "This is a sample notice. An open day lets learners meet mentors and ask questions about courses.",
+        "Visitors can see how the short, practical courses work and pick the right starting point.",
+        "No registration is needed in this sample scenario."
+      ],
+      "image": "/images/covers/event.svg"
+    },
+    {
+      "id": "6",
+      "title": "Updated Membership Guidelines",
+      "description": "Sample announcement about updated membership guidelines for the new term. Please read before enrolling.",
+      "category": "Announcement",
+      "date": "2026-11-05",
+      "status": "Published",
+      "details": [
+        "This is a sample notice about updated membership guidelines for the new term.",
+        "Learners are asked to read the guidelines before enrolling in any course.",
+        "Questions can be sent to the team through the contact page."
+      ],
+      "image": "/images/covers/announcement.svg"
+    },
+    {
+      "id": "7",
+      "title": "Git & GitHub Training: Registration Closed",
+      "description": "Sample notice: registration for the Git & GitHub beginner training has closed. A waiting list is available for the next batch.",
+      "category": "Training",
+      "date": "2026-10-28",
+      "status": "Closed",
+      "details": [
+        "This is a sample notice. Registration for the Git & GitHub beginner training has now closed.",
+        "Learners who missed the deadline can ask to join the waiting list for the next batch.",
+        "Use the contact page to be added to the waiting list."
+      ],
+      "image": "/images/covers/training.svg"
+    },
+    {
+      "id": "8",
+      "title": "Portal Maintenance Window",
+      "description": "Sample announcement: the learning portal may be unavailable for a short time during planned maintenance this weekend.",
+      "category": "Announcement",
+      "date": "2026-10-20",
+      "status": "Published",
+      "details": [
+        "This is a sample notice. The learning portal may be briefly unavailable during planned maintenance.",
+        "No action is needed from learners. Saved work will not be affected in this sample scenario."
+      ],
+      "image": "/images/covers/announcement.svg"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "YSSE Weekly Learning Session",
+      "description": "Sample learning session where members share what they learned this week and ask questions.",
+      "category": "Learning",
+      "date": "2026-12-05",
+      "time": "08:00 PM",
+      "location": "Online (sample)",
+      "image": "/images/covers/learning.svg"
+    },
+    {
+      "id": "2",
+      "title": "Beginner Web Workshop",
+      "description": "Sample hands-on workshop for first-time web builders using HTML, CSS and a little JavaScript.",
+      "category": "Workshop",
+      "date": "2026-12-12",
+      "time": "02:00 PM",
+      "location": "Online (sample)",
+      "image": "/images/covers/workshop.svg"
+    },
+    {
+      "id": "3",
+      "title": "Annual Tech Fair",
+      "description": "Sample showcase of learner projects with volunteer-run activities and guest talks.",
+      "category": "Community",
+      "date": "2026-12-20",
+      "time": "11:00 AM",
+      "location": "Venue to be announced",
+      "image": "/images/covers/community.svg"
+    },
+    {
+      "id": "4",
+      "title": "Career Guidance Talk",
+      "description": "Sample talk where mentors share advice on starting a career in software and IT.",
+      "category": "Career",
+      "date": "2027-01-09",
+      "time": "04:00 PM",
+      "location": "Venue to be announced",
+      "image": "/images/covers/career.svg"
+    },
+    {
+      "id": "5",
+      "title": "Open Day: Meet the Mentors",
+      "description": "Sample open day where learners met mentors and asked about courses.",
+      "category": "Community",
+      "date": "2026-11-12",
+      "time": "10:00 AM",
+      "location": "Venue to be announced",
+      "image": "/images/covers/community.svg"
+    },
+    {
+      "id": "6",
+      "title": "Python Basics Bootcamp",
+      "description": "Sample one-day bootcamp that introduced variables, loops and functions in Python.",
+      "category": "Workshop",
+      "date": "2026-11-21",
+      "time": "10:00 AM",
+      "location": "Online (sample)",
+      "image": "/images/covers/workshop.svg"
+    },
+    {
+      "id": "7",
+      "title": "Intra-YSSE Coding Challenge",
+      "description": "Sample friendly coding competition for members with small prizes (fictional).",
+      "category": "Competition",
+      "date": "2026-10-30",
+      "time": "03:00 PM",
+      "location": "Online (sample)",
+      "image": "/images/covers/competition.svg"
+    }
+  ]
+}
